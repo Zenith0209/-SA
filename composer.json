@@ -1,0 +1,10 @@
+{
+    "name": "project/e2e-test",
+    "description": "E2E test for project",
+    "require-dev": {
+        "codeception/codeception": "^4.0",
+        "codeception/module-webdriver": "*",
+        "phpunit/phpunit": "*",
+        "codeception/phpunit-wrapper": "^9.0"
+    }
+}
