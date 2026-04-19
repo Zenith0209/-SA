@@ -1,0 +1,83 @@
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#efefef;
+}
+
+/* Header */
+.header{
+  background:#2F6FC2;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logout{
+  background:white;
+  border:none;
+  padding:5px 15px;
+  border-radius:10px;
+}
+
+/* Tabs */
+.tabs{
+  background:#ddd;
+  padding:10px 20px;
+}
+
+.tab{
+  margin-right:10px;
+  padding:10px 20px;
+  background:#bbb;
+  color:white;
+}
+
+.active{
+  background:#888;
+}
+
+/* Top bar */
+.top-bar{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  margin-bottom:20px;
+}
+
+.date{
+  padding:5px;
+}
+
+.search-box input{
+  padding:5px;
+}
+
+.search-box button{
+  padding:5px;
+}
+
+/* Table */
+.table{
+  display:grid;
+  grid-template-columns:2fr 1fr 1.5fr 1fr 1fr;
+  gap:5px;
+  margin-bottom:20px;
+}
+
+.cell{
+  background:#f3e2c5;
+  padding:15px;
+  text-align:center;
+}
+
+.header-cell{
+  background:#f1b64d;
+  font-weight:bold;
+}
+
+/* 第二區塊 */
+.blue .cell{
+  background:#cfe0f5;
+}

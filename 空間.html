@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>課指組系統</title>
+<style>
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #efefef;
+}
+
+/* Header */
+.header {
+  background: #2F6FC2;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+}
+
+.tabs {
+  background: #ddd;
+  padding: 10px;
+}
+
+.tabs button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.active {
+  background: #999;
+  color: white;
+}
+
+/* Table */
+.table {
+  margin: 30px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+}
+
+.cell {
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.header-cell {
+  background: #f1b64d;
+  font-weight: bold;
+}
+
+/* Button */
+.btn {
+  padding: 10px 20px;
+  background: #2F6FC2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Calendar */
+.calendar {
+  margin: 30px;
+  padding: 20px;
+  background: white;
+  width: 300px;
+}
+
+.day {
+  display: inline-block;
+  width: 40px;
+  text-align: center;
+  margin: 5px;
+}
+
+.selected {
+  background: orange;
+  border-radius: 50%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div>課指組校園資源與活動管理系統</div>
+  <div>首頁 | 個人資訊 | 登出</div>
+</div>
+
+<div class="tabs">
+  <button onclick="showPage('equipment')">器材借用</button>
+  <button onclick="showPage('venue')">場地申請</button>
+</div>
+
+<!-- 器材頁 -->
+<div id="equipment">
+  <div class="table">
+
+    <div class="row">
+      <div class="cell header-cell">器材</div>
+      <div class="cell header-cell">限借</div>
+      <div class="cell header-cell">可借用</div>
+      <div class="cell header-cell">申請中</div>
+      <div class="cell header-cell">已借用</div>
+    </div>
+
+    <div class="row">
+      <div class="cell">A1 喊話器</div>
+      <div class="cell">1</div>
+      <div class="cell">6/12</div>
+      <div class="cell">4</div>
+      <div class="cell">6</div>
+    </div>
+
+    <div class="row">
+      <div class="cell">A2 麥克風</div>
+      <div class="cell">2</div>
+      <div class="cell">8/9</div>
+      <div class="cell">1</div>
+      <div class="cell">1</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 場地頁 -->
+<div id="venue" style="display:none;">
+  <div style="display:flex;">
+    
+    <!-- 日曆 -->
+    <div class="calendar">
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day selected">10</div>
+    </div>
+
+    <!-- 表格 -->
+    <div class="table">
+      <div class="row">
+        <div class="cell header-cell">時間</div>
+        <div class="cell header-cell">社團</div>
+        <div class="cell header-cell">用途</div>
+      </div>
+
+      <div class="row">
+        <div class="cell">10:00-12:00</div>
+        <div class="cell">基服社</div>
+        <div class="cell">練舞</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div style="text-align:right; margin:30px;">
+    <button class="btn">我要申請</button>
+  </div>
+</div>
+
+<script>
+function showPage(page) {
+  document.getElementById("equipment").style.display = "none";
+  document.getElementById("venue").style.display = "none";
+
+  document.getElementById(page).style.display = "block";
+}
+</script>
+
+</body>
+</html>
